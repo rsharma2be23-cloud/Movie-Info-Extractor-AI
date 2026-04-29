@@ -1,0 +1,13 @@
+# Reading the .env file
+python-dotenv
+
+# API Clients
+groq
+tavily-python
+google-generativeai
+mistralai
+
+# Recommended for Agentic workflows
+langchain-groq
+langchain-google-genai
+streamlit
